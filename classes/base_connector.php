@@ -113,7 +113,7 @@ abstract class base_connector {
             if ($model->supports_vision() && array_key_exists('itt', $result)) {
                 $result['itt'][] = $name;
             }
-            // Local extension (AIS.chat Hamburg): embedding models for the purpose aipurpose_embedding.
+            // Local extension (AIS.chat): embedding models for the purpose aipurpose_embedding.
             if ($model->supports_embedding() && array_key_exists('embedding', $result)) {
                 $result['embedding'][] = $name;
             }
@@ -218,7 +218,7 @@ abstract class base_connector {
     abstract public function get_unit(): unit;
 
     /**
-     * Local extension (AIS.chat Hamburg): create embeddings for texts (purpose aipurpose_embedding).
+     * Local extension (AIS.chat): create embeddings for texts (purpose aipurpose_embedding).
      *
      * Connectors that support embeddings override this method. The default returns null (not supported).
      *

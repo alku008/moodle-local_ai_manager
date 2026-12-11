@@ -15,7 +15,7 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * Version file for aipurpose_embedding (local extension AIS.chat Hamburg).
+ * Version file for aipurpose_embedding (local extension AIS.chat).
  *
  * @package    aipurpose_embedding
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later

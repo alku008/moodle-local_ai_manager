@@ -105,7 +105,7 @@ class connector extends \local_ai_manager\base_connector {
     }
 
     /**
-     * Local extension (AIS.chat Hamburg): embeddings via Ollama's /api/embed.
+     * Local extension (AIS.chat): embeddings via Ollama's /api/embed.
      *
      * @param string[] $texts the texts
      * @param int $timeout timeout in seconds

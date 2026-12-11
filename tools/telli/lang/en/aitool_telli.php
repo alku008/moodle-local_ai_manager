@@ -54,7 +54,7 @@ $string['sincetime'] = 'Time since that consumption statistics should be calcula
 $string['statuscode'] = 'Status code';
 $string['usage'] = 'Usage';
 $string['wholeconsumption'] = 'Whole consumption';
-// Local extension (AIS.chat Hamburg): import models of the API key.
+// Local extension (AIS.chat): import models of the API key.
 $string['modelleuebernehmen'] = 'Import models from the API';
 $string['modelleuebernehmen_anlegen'] = 'create connection';
 $string['modelleuebernehmen_art'] = 'Type';

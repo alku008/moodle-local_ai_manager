@@ -150,7 +150,7 @@ class connector extends \local_ai_manager\base_connector {
     }
 
     /**
-     * Local extension (AIS.chat Hamburg): embeddings via the OpenAI-compatible endpoint /v1/embeddings.
+     * Local extension (AIS.chat): embeddings via the OpenAI-compatible endpoint /v1/embeddings.
      *
      * The instance endpoint may be the embeddings endpoint itself or a chat completions endpoint (it is then rewritten).
      *

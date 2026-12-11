@@ -15,7 +15,7 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * Local extension (AIS.chat Hamburg, 17.11.2026): import the models the API key may use (GET /v1/models) into the model list of
+ * Local extension (AIS.chat, 17.11.2026): import the models the API key may use (GET /v1/models) into the model list of
  * the AI manager, optionally create a connection per text model and offer it in the AI control center.
  *
  * @package    aitool_telli

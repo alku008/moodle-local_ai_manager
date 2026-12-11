@@ -1,5 +1,5 @@
 <?php
-// Lokale Erweiterung (AIS.chat Hamburg): Modelle des API-Schlüssels übernehmen. Übrige deutsche Texte kommen aus dem Sprachpaket.
+// Lokale Erweiterung (AIS.chat): Modelle des API-Schlüssels übernehmen. Übrige deutsche Texte kommen aus dem Sprachpaket.
 $string['modelleuebernehmen'] = 'Modelle aus der API übernehmen';
 $string['modelleuebernehmen_anlegen'] = 'Verbindung anlegen';
 $string['modelleuebernehmen_art'] = 'Art';

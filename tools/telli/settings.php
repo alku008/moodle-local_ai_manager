@@ -47,7 +47,7 @@ if ($hassiteconfig) {
     );
 
 
-    // Lokal (AIS.chat Hamburg, 17.11.2026): Modelle des API-Schlüssels übernehmen (Modellliste, Verbindungen, Kontrollzentrum).
+    // Lokal (AIS.chat, 17.11.2026): Modelle des API-Schlüssels übernehmen (Modellliste, Verbindungen, Kontrollzentrum).
     $settings->add(new admin_setting_description('aitool_telli/modelleuebernehmenlink',
         new lang_string('modelleuebernehmen', 'aitool_telli'),
         new lang_string('modelleuebernehmen_desc', 'aitool_telli') . '<br>' . html_writer::link(

@@ -17,7 +17,7 @@
 namespace local_ai_manager\local;
 
 /**
- * Local extension (AIS.chat Hamburg): embeddings through the purpose "embedding" of the current tenant.
+ * Local extension (AIS.chat): embeddings through the purpose "embedding" of the current tenant.
  *
  * Callers must check the user's access themselves before (e.g. with ai_manager_utils::get_ai_config() for the purpose they serve).
  * Requests are not logged and not counted against the users' request limits; they only need the tenant to be enabled and a tool

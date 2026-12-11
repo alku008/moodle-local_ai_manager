@@ -1,4 +1,6 @@
-# Zweig `ais-chat-hamburg`: Erweiterungen für AIS.chat (Hamburg)
+# Zweig `ais-chat-hamburg`: Erweiterungen für AIS.chat
+
+**Privates Projekt von Alexandra Kück** – kein offizielles Angebot des Landesinstituts (LI) oder der Stadt Hamburg.
 
 Lokal erprobt in Moodle 5.2.4 mit AIS.chat (frühere telli-API, OpenAI-kompatibel) über den Telli-Anschluss des AI Managers.
 Die drei Zweige gehören zusammen und bauen auf diesen Ständen von github.com/bycs-lp auf:

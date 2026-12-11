@@ -90,7 +90,7 @@ class connector extends base_connector {
     }
 
     /**
-     * Local extension (AIS.chat Hamburg): embeddings through the wrapped OpenAI-compatible connector (/v1/embeddings).
+     * Local extension (AIS.chat): embeddings through the wrapped OpenAI-compatible connector (/v1/embeddings).
      *
      * @param string[] $texts the texts
      * @param int $timeout timeout in seconds
@@ -249,7 +249,7 @@ class connector extends base_connector {
             $this->wrappedconnector = $connectorfactory->get_connector_by_connectorname('dalle');
             $endpointsuffix = 'v1/images/generations';
         } else if (in_array($instance->get_model_id(), $this->get_model_ids_by_purpose()['embedding'] ?? [])) {
-            // Local extension (AIS.chat Hamburg): embedding models use the OpenAI-compatible endpoint /v1/embeddings.
+            // Local extension (AIS.chat): embedding models use the OpenAI-compatible endpoint /v1/embeddings.
             $this->wrappedconnector = $connectorfactory->get_connector_by_connectorname('chatgpt');
             $endpointsuffix = 'v1/embeddings';
         } else {

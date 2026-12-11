@@ -425,7 +425,7 @@ function xmldb_local_ai_manager_upgrade($oldversion) {
     }
 
     if ($oldversion < 2026102308) {
-        // Local extension (AIS.chat Hamburg): models can create embeddings (new purpose aipurpose_embedding).
+        // Local extension (AIS.chat): models can create embeddings (new purpose aipurpose_embedding).
         $table = new xmldb_table('local_ai_manager_model');
         $field = new xmldb_field('embedding', XMLDB_TYPE_INTEGER, '1', null, null, null, '0', 'stt');
         if (!$dbman->field_exists($table, $field)) {
